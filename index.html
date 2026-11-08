@@ -320,8 +320,8 @@
         </div>
         <div class="card half reveal">
           <h3>效果放在對的拍上</h3>
-          <p>漸變黑、慢動作、變速、抽幀脫影、相機介面、人物去背；轉場有拉伸、雜訊、漏光、白閃、溶接。整片一次鋪，或只改一顆鏡頭。</p>
-          <div class="tags"><span>漸變黑</span><span>慢動作</span><span>抽幀脫影</span><span>去背</span><span>白閃</span><span>漏光</span></div>
+          <p>12 種跟著節拍走的效果：漸變黑、快速剪切、稜鏡、縮放、循環、剪切、慢動作、變速、閃光、RGB、分割、色相。整片一次鋪，或只改一顆鏡頭。</p>
+          <div class="tags"><span>漸變黑</span><span>稜鏡</span><span>閃光</span><span>RGB</span><span>分割</span><span>慢動作</span></div>
         </div>
         <div class="card half reveal">
           <h3>一支片，三種比例</h3>
@@ -337,8 +337,8 @@
           <p>直接錄旁白，或保留影片原聲，跟配樂混在一起。</p>
         </div>
         <div class="card third reveal">
-          <h3>美顏</h3>
-          <p>柔膚、勻膚、白皙、亮眼白牙、臉部補光、瘦臉、大眼，逐項調。</p>
+          <h3>美顏與美體</h3>
+          <p>磨皮、美白、勻膚、祛斑祛痘、瘦臉、大眼逐項調；美體有瘦身、瘦腰、瘦腿、長腿、寬肩。多人畫面可以鎖定同一個人，整支片只處理他。</p>
         </div>
         <div class="card third reveal">
           <h3>不限次數</h3>
@@ -376,7 +376,7 @@
           <p class="sub">核心功能全部能用。</p>
           <ul>
             <li>自動踩點剪輯，不限次數</li>
-            <li>一鍵風格、效果與轉場</li>
+            <li>一鍵風格與 12 種效果</li>
             <li>8 種 Light 濾鏡</li>
             <li>直式 9:16 輸出</li>
             <li>成片帶 GoClip 浮水印與片尾</li>
@@ -388,7 +388,7 @@
           <ul>
             <li>去掉浮水印與片尾</li>
             <li>全部 27 種濾鏡（含 Cinema、Texture）</li>
-            <li>美顏</li>
+            <li>美顏與美體</li>
             <li>方形 1:1 與橫式 16:9 輸出</li>
           </ul>
           <div class="prices">
@@ -471,10 +471,10 @@
 
   // 一鍵風格示意：16 拍（4 小節），黃色是效果落點，重拍優先
   const STYLES = {
-    pulse: { note: "Pulse：慢的地方更慢、快的地方更快，切點拉伸換過去。", hits: [0, 3, 4, 8, 11, 12] },
-    punch: { note: "Punch：重拍上切黑，換鏡頭打白光。", hits: [0, 4, 8, 12, 14] },
-    haze: { note: "Haze：殘影、放慢，切點漏光溶接。", hits: [0, 8] },
-    pure: { note: "Pure：只留踩點剪輯，不加效果也不加轉場。", hits: [] },
+    pulse: { note: "Pulse：慢的地方更慢、快的地方更快，重拍上循環、縮放。", hits: [0, 3, 4, 8, 11, 12] },
+    punch: { note: "Punch：重拍上切黑、打閃光、RGB 錯位。", hits: [0, 4, 8, 12, 14] },
+    haze: { note: "Haze：放慢、色相流轉、稜鏡。", hits: [0, 8] },
+    pure: { note: "Pure：只留踩點剪輯，不加任何效果。", hits: [] },
   };
   const row = document.getElementById("beatRow");
   const note = document.getElementById("styleNote");
