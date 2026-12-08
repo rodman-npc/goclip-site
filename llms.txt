@@ -1,0 +1,16 @@
+# GoClip
+
+> GoClip 是 iPhone 上的踩點剪輯 App：讀出音樂的節拍，挑出每支影片的精華，把每個切點落在拍點上。全部在手機上運算，不上傳影片、不需要帳號。
+
+- 平台：iPhone，iOS 16.4 以上（App Store 審核中；Android 版開發中）
+- 功能：自動踩點剪輯、一鍵風格（Pulse／Punch／Haze／Pure）、12 種節拍效果、27 種濾鏡、美顏與美體、旁白與原聲、9:16／1:1／16:9 輸出
+- 內建音樂：CC0 授權，發布不需署名
+- 隱私：不收集任何資料，沒有帳號、分析工具或廣告
+- 方案：免費版不限次數（成品帶浮水印與片尾）；Pro 月訂閱 NT$120、年訂閱 NT$690（前 3 天免費）、終身買斷 NT$1,590，實際價格以 App Store 為準
+
+## 頁面
+
+- [首頁](https://goclip.cc/)：產品介紹、功能、方案與常見問題
+- [支援](https://goclip.cc/support.html)：使用說明與聯絡方式
+- [隱私權政策](https://goclip.cc/privacy.html)
+- [服務條款](https://goclip.cc/terms.html)

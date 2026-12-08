@@ -1,0 +1,32 @@
+# 每次發布與每週一檢查：壞連結（lychee）與載入速度／SEO／無障礙（Lighthouse CI）。
+name: site-checks
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --exclude-path fonts --exclude '^mailto:' './*.html'
+          fail: true
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            https://goclip.cc/
+            https://goclip.cc/support.html
+            https://goclip.cc/privacy.html
+            https://goclip.cc/terms.html
+          configPath: .github/lighthouserc.json
+          uploadArtifacts: true

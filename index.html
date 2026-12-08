@@ -5,10 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GoClip：丟進影片，剪在拍子上</title>
 <meta name="description" content="GoClip 讀出音樂的節拍，把你的影片自動剪在每一拍上。全部在 iPhone 上完成，不上傳、不需要帳號。">
-<link rel="icon" href="./assets/icon.png">
+<link rel="canonical" href="https://goclip.cc/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoClip">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://goclip.cc/">
 <meta property="og:title" content="GoClip：丟進影片，剪在拍子上">
 <meta property="og:description" content="挑幾支影片、選一首歌，GoClip 把畫面切在每一個節拍上。">
-<meta property="og:image" content="https://goclip.cc/assets/media/output.jpg">
+<meta property="og:image" content="https://goclip.cc/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GoClip：丟進影片，剪在拍子上。右側是 GoClip 的剪輯畫面。">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://goclip.cc/#org","name":"GoClip","url":"https://goclip.cc/","logo":"https://goclip.cc/assets/icon.png","email":"beemen.official@gmail.com"},{"@type":"WebSite","@id":"https://goclip.cc/#site","url":"https://goclip.cc/","name":"GoClip","inLanguage":"zh-Hant","publisher":{"@id":"https://goclip.cc/#org"}},{"@type":"MobileApplication","name":"GoClip","operatingSystem":"iOS 16.4 以上","applicationCategory":"MultimediaApplication","description":"GoClip 讀出音樂的節拍，把你的影片自動剪在每一拍上。全部在 iPhone 上完成，不上傳、不需要帳號。","url":"https://goclip.cc/","image":"https://goclip.cc/assets/og.jpg","inLanguage":"zh-Hant","publisher":{"@id":"https://goclip.cc/#org"},"offers":[{"@type":"Offer","name":"免費","price":"0","priceCurrency":"TWD"},{"@type":"Offer","name":"Pro 月訂閱","price":"120","priceCurrency":"TWD"},{"@type":"Offer","name":"Pro 年訂閱","price":"690","priceCurrency":"TWD"},{"@type":"Offer","name":"Pro 終身買斷","price":"1590","priceCurrency":"TWD"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"什麼時候可以下載？","acceptedAnswer":{"@type":"Answer","text":"GoClip 正在 App Store 審核中，上架後這裡會換成下載連結。"}},{"@type":"Question","name":"哪些 iPhone 可以用？","acceptedAnswer":{"@type":"Answer","text":"iOS 16.4 以上的 iPhone 都可以。Android 版正在開發。"}},{"@type":"Question","name":"內建的音樂可以發到社群嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。內建曲庫都是 CC0 授權，可以自由使用，也不需要標註作者。"}},{"@type":"Question","name":"我的影片會被上傳嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。所有分析和輸出都在你的手機上完成，GoClip 沒有伺服器會收到你的影片。"}},{"@type":"Question","name":"免費版可以用多久？","acceptedAnswer":{"@type":"Answer","text":"沒有期限，也不限次數。免費版輸出的影片會帶 GoClip 浮水印和片尾，升級 Pro 就能拿掉。"}},{"@type":"Question","name":"怎麼取消訂閱？","acceptedAnswer":{"@type":"Answer","text":"在 iPhone 的「設定」→ 你的名字 →「訂閱項目」裡取消。終身買斷只付一次，不會自動續訂。"}}]}]}</script>
 <style>
   :root {
     color-scheme: dark;
@@ -237,7 +250,7 @@
       </div>
       <div class="reveal" style="position:relative">
         <div class="phone">
-          <video src="./assets/media/editor.mp4" poster="./assets/media/editor.jpg" autoplay muted loop playsinline aria-label="GoClip 編輯畫面錄影：四支旅行影片自動剪在 108 BPM 的節拍上"></video>
+          <video src="./assets/media/editor.mp4" poster="./assets/media/editor.avif" autoplay muted loop playsinline aria-label="GoClip 編輯畫面錄影：四支旅行影片自動剪在 108 BPM 的節拍上"></video>
         </div>
         <div class="chip chip-1"><span class="beat" aria-hidden="true"></span><b>108</b> BPM</div>
         <div class="chip chip-2">已剪好 <b>13</b> 小節</div>
@@ -279,7 +292,7 @@
   <section style="background:var(--bg-2)">
     <div class="wrap demo">
       <div class="frame reveal">
-        <video src="./assets/media/output.mp4" poster="./assets/media/output.jpg" autoplay muted loop playsinline aria-label="GoClip 剪好的成品"></video>
+        <video src="./assets/media/output.mp4" poster="./assets/media/output.avif" autoplay muted loop playsinline aria-label="GoClip 剪好的成品"></video>
       </div>
       <div class="reveal">
         <p class="eyebrow">一鍵風格</p>
@@ -311,7 +324,7 @@
             <p>每個濾鏡都先算好縮圖給你挑，點一下整支影片就換上，強度和亮度都能再微調。</p>
             <div class="tags"><span>Light</span><span>Cinema</span><span>Texture</span></div>
           </div>
-          <div class="mini-phone"><video src="./assets/media/filters.mp4" poster="./assets/media/filters.jpg" autoplay muted loop playsinline aria-label="切換濾鏡的錄影"></video></div>
+          <div class="mini-phone"><video src="./assets/media/filters.mp4" poster="./assets/media/filters.avif" autoplay muted loop playsinline aria-label="切換濾鏡的錄影"></video></div>
         </div>
         <div class="card third reveal">
           <p class="big">4/4</p>
@@ -456,6 +469,7 @@
     <span>© 2026 GoClip Official</span>
     <nav>
       <a href="./privacy.html">隱私權政策</a>
+      <a href="./terms.html">服務條款</a>
       <a href="./support.html">支援</a>
       <a href="mailto:beemen.official@gmail.com">beemen.official@gmail.com</a>
     </nav>
