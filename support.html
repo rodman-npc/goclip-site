@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://goclip.cc/support.html">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
-<meta name="theme-color" content="#020202">
+<meta name="theme-color" content="#0b0b0c">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GoClip">
 <meta property="og:url" content="https://goclip.cc/support.html">
@@ -16,26 +16,21 @@
 <meta property="og:description" content="GoClip 支援：使用說明、訂閱與購買問題、聯絡方式。">
 <meta property="og:image" content="https://goclip.cc/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-  :root { color-scheme: dark; }
-  body { margin:0; background:#020202; color:#eeeeee;
-    font:16px/1.75 "Figtree","Instrument Sans",-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang TC",sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:64px 24px 96px; }
-  h1 { font-size:32px; letter-spacing:-.02em; margin:0 0 8px; }
-  h2 { font-size:20px; margin:44px 0 12px; }
-  h3 { font-size:16px; margin:26px 0 6px; color:#f6c90e; }
-  p, li { color:#c8c8c8; }
-  .meta { color:#7d7d7d; font-size:14px; margin:0 0 40px; }
-  a { color:#f6c90e; }
-  strong { color:#eeeeee; }
-  ul { padding-left:20px; }
-  hr { border:0; border-top:1px solid #222; margin:56px 0; }
-</style>
+<link rel="preload" href="./assets/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./site.css">
 </head>
 <body>
-<main>
+<a class="skip" href="#main">跳到主要內容</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="240 130 632 764"><path fill="currentColor" d="M270 216Q270 150 328 186L436 250.5V773.5L328 838Q270 874 270 808ZM476 274.4L612 355.7V668.3L476 749.6ZM652 379.5L800 468Q856 512 800 556L652 644.5Z"/></symbol></svg>
+<header class="nav">
+  <div class="container nav__bar">
+    <a class="wordmark" href="./" aria-label="GoClip 首頁"><svg aria-hidden="true"><use href="#logo"/></svg>GoClip</a>
+    <a class="btn btn--quiet btn--small" href="./">回首頁</a>
+  </div>
+</header>
+<main id="main" class="prose">
+<div class="container">
 
-<p><a href="./">GoClip 首頁</a></p>
 
 <h1>GoClip 支援</h1>
 <p class="meta">需要協助？寫信給我們：<a href="mailto:beemen.official@gmail.com">beemen.official@gmail.com</a></p>
@@ -74,7 +69,7 @@
 <h2>FAQ</h2>
 
 <h3>What is GoClip?</h3>
-<p>Pick a few videos or photos, choose a song, and GoClip automatically cuts your footage to the beat. Everything is processed on your device — no internet, no account required.</p>
+<p>Pick a few videos or photos, choose a song, and GoClip automatically cuts your footage to the beat. Everything is processed on your device. No internet, no account required.</p>
 
 <h3>Does it need an internet connection?</h3>
 <p>No. GoClip works fully offline.</p>
@@ -83,7 +78,7 @@
 <p>No. There are no servers. Your media and exports stay on your phone. See the <a href="./privacy.html">Privacy Policy</a>.</p>
 
 <h3>Can I use my own music?</h3>
-<p>Yes — import your own audio from the Files app. GoClip also ships with a built-in library of CC0 licensed tracks.</p>
+<p>Yes. Import your own audio from the Files app. GoClip also ships with a built-in library of CC0 licensed tracks.</p>
 
 <h3>What is the export format?</h3>
 <p>1080×1920 (vertical 9:16), H.264 MP4, saved to your photo library.</p>
@@ -97,6 +92,20 @@
 <h2>Report a Problem</h2>
 <p>Email <a href="mailto:beemen.official@gmail.com">beemen.official@gmail.com</a> with your iPhone model, iOS version, GoClip version, and steps to reproduce. We usually reply within two business days.</p>
 
+</div>
 </main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__mast">
+      <a class="wordmark" href="./" aria-label="GoClip 首頁"><svg aria-hidden="true"><use href="#logo"/></svg>GoClip</a>
+      <nav aria-label="頁尾">
+        <a href="./privacy.html">隱私權政策</a>
+        <a href="./terms.html">服務條款</a>
+        <a href="./support.html">支援</a>
+      </nav>
+    </div>
+    <p class="footer__legal">踩點剪輯 App。© 2026 GoClip Official</p>
+  </div>
+</footer>
 </body>
 </html>
